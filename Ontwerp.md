@@ -1,5 +1,9 @@
-## Eerste schetsen
+## navigeren door schetsen
+### Eerste schetsen
+* [Boudewijn](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Ontwerp#boudewijn)
+* [Emona](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Ontwerp#emona)
 
+## Eerste schetsen
 ### Boudewijn
 <img width="337" alt="Schermafbeelding 2022-10-05 om 10 44 59" src="https://user-images.githubusercontent.com/90447045/194019590-3a7540cd-39b1-4e04-a0d1-56cff553399c.png">
 <img width="318" alt="Schermafbeelding 2022-10-05 om 10 45 12" src="https://user-images.githubusercontent.com/90447045/194019607-55082245-8105-4747-96cf-5fa0a6c9c444.png">
