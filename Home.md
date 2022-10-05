@@ -11,7 +11,7 @@ Welcome to the lose-your-head-the-client-case wiki!
 * 🎁 [Presentatie]()
 
 ## Navigeer door deze Repository heen.
-* 💻 [Code]()
+* 💻 [Code](https://github.com/EmonaSantiago/lose-your-head-the-client-case)
 * ❌ [Issues]()
-* 🧾 [Github Projects]()
+* 🧾 [Github Projects](https://github.com/EmonaSantiago/lose-your-head-the-client-case/projects?query=is%3Aopen)
  
