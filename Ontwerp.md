@@ -1,11 +1,12 @@
 ## Eerste schetsen
 
 ### Boudewijn
-
+<img width="337" alt="Schermafbeelding 2022-10-05 om 10 44 59" src="https://user-images.githubusercontent.com/90447045/194019590-3a7540cd-39b1-4e04-a0d1-56cff553399c.png">
+<img width="318" alt="Schermafbeelding 2022-10-05 om 10 45 12" src="https://user-images.githubusercontent.com/90447045/194019607-55082245-8105-4747-96cf-5fa0a6c9c444.png">
 
 
 ### Emona 
 
-<img width="500" alt="Schermafbeelding 2022-10-05 om 10 39 05" src="https://user-images.githubusercontent.com/90447045/194018249-1d7ffbe6-9422-439a-ae71-52a6a506b8f5.png">
-<img width="400" alt="Schermafbeelding 2022-10-05 om 10 40 49" src="https://user-images.githubusercontent.com/90447045/194018563-2e7d043d-ffa6-47d5-972a-dfa0d564913f.png">
-<img width="500" alt="Schermafbeelding 2022-10-05 om 10 42 20" src="https://user-images.githubusercontent.com/90447045/194018915-03001929-9776-431e-a21b-6e41d9111510.png">
+<img width="300" alt="Schermafbeelding 2022-10-05 om 10 39 05" src="https://user-images.githubusercontent.com/90447045/194018249-1d7ffbe6-9422-439a-ae71-52a6a506b8f5.png">
+<img width="300" alt="Schermafbeelding 2022-10-05 om 10 40 49" src="https://user-images.githubusercontent.com/90447045/194018563-2e7d043d-ffa6-47d5-972a-dfa0d564913f.png">
+<img width="300" alt="Schermafbeelding 2022-10-05 om 10 42 20" src="https://user-images.githubusercontent.com/90447045/194018915-03001929-9776-431e-a21b-6e41d9111510.png">
