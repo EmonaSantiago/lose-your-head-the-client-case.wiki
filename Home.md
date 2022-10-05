@@ -2,7 +2,7 @@ Welcome to the lose-your-head-the-client-case wiki!
 
 ## Navigeer door deze wiki heen. 
 * 📝 [Debriefing](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Debriefing)
-* 👀 [Analyse]()
+* 👀 [Analyse](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Analyse)
 * 📐 [Ontwerp](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Ontwerp)
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
