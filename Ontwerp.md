@@ -4,7 +4,7 @@
 * [Emona](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Ontwerp#emona)
 ### Figma designs
 * [Boudewijn]()
-* [Emona]()
+* [Emona](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Ontwerp#emona-1)
 
 ## Eerste schetsen
 ### Boudewijn
