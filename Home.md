@@ -7,7 +7,7 @@ Welcome to the lose-your-head-the-client-case wiki!
 * 🔨 [Bouwen]()
 * 🛠 [Integreren]()
 * 🔌 [Testen]()
-* 🤝 [Samenwerken]()
+* 🤝 [Samenwerken](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Samenwerking)
 * 🎁 [Presentatie]()
 
 ## Navigeer door deze Repository heen.
