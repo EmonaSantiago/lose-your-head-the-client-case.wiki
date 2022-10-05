@@ -16,3 +16,12 @@
 <img width="300" alt="Schermafbeelding 2022-10-05 om 10 39 05" src="https://user-images.githubusercontent.com/90447045/194018249-1d7ffbe6-9422-439a-ae71-52a6a506b8f5.png">
 <img width="300" alt="Schermafbeelding 2022-10-05 om 10 40 49" src="https://user-images.githubusercontent.com/90447045/194018563-2e7d043d-ffa6-47d5-972a-dfa0d564913f.png">
 <img width="300" alt="Schermafbeelding 2022-10-05 om 10 42 20" src="https://user-images.githubusercontent.com/90447045/194018915-03001929-9776-431e-a21b-6e41d9111510.png">
+
+## Figma designs
+### Boudewijn
+
+### Emona
+<img width="1017" alt="Schermafbeelding 2022-10-05 om 10 51 27" src="https://user-images.githubusercontent.com/90447045/194021914-560b1580-08e3-4683-a931-8f02351098b4.png">
+
+<img width="1008" alt="Schermafbeelding 2022-10-05 om 10 57 07" src="https://user-images.githubusercontent.com/90447045/194021987-468832c1-b6ed-469b-9d65-2a947ef70ff1.png">
+
