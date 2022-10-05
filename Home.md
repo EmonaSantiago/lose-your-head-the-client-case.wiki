@@ -7,6 +7,7 @@ Welcome to the lose-your-head-the-client-case wiki!
 * 🔨 [Bouwen]()
 * 🛠 [Integreren]()
 * 🔌 [Testen]()
+* 🤝 [Samenwerken]()
 * 🎁 [Presentatie]()
 
 ## Navigeer door deze Repository heen.
