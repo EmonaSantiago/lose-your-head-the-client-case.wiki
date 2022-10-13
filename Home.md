@@ -5,7 +5,7 @@ Welcome to the lose-your-head-the-client-case wiki!
 * 👀 [Analyse](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Analyse)
 * 📐 [Ontwerp](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Ontwerp)
 * 🔨 [Bouwen](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/%F0%9F%94%A8-Bouwen)
-* 🛠 [Integreren]()
+* 🛠 [Integreren](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/%F0%9F%9B%A0-Integreren)
 * 🔌 [Testen](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/%F0%9F%94%8C-Testen)
 * 🤝 [Samenwerken](https://github.com/EmonaSantiago/lose-your-head-the-client-case/wiki/Samenwerking)
 * 🎁 [Presentatie]()
