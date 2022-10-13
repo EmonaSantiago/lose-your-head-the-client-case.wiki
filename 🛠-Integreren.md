@@ -1,0 +1,1 @@
+Het integereren van dit project stelde niet tot weinig voor. Wij hebben voor het publiceren van dit project gekozen voor het gebruik van vercel, omdat dit de meest simpele en snelste optie was om ons project te publiceren. Het was voor ons puur en kwestie van een aantal clicks en toen stond ons project live op vercel.
