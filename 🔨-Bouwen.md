@@ -5,3 +5,7 @@ Wij begonnen met het bouwen van dit project door een GitHub project board aan te
 #### Boudewijn
 
 Mijn eerste taak binnen dit project was het bouwen van de homepagina, de geanimeerde cursor en het integreren van prismic, zodat de data van de pagina's dynamisch zou zijn. Ik had gelukkig niet super veel moeite met het bouwen van de homepagina, maar bij het maken van de geanimeerde cursor heb ik wel hulp van mede-studenten gehad. Tot slot moest ik mijn homepagina nog integereren met prismic en dit was aardig lastig, maar is mij uiteindelijk met hulp van mede-studenten wel gelukt.
+
+#### Emona 
+
+Mijn taak was het bouwen van de detailpagina. Ik vond de pagina erg saai dus zat ik erg lang aan de styling CSS. Ook duurde alles iets langer dan normaal, doordat code wat lastiger te volgen was. CMD-MIDTERM heeft erg veel data dus was data inladen een enorme uitdaging. Hiervoor heb ik Boudewijn om hulp gevraagd, omdat het mij echt niet lukte. Hij heeft ook geprobeerd alles uit te leggen. Tijdens het werken met Boudewijn heeft hij mij veel geleerd: Pull request, merge, goeie projectboard aanmaken, issues inschieten en code zelf. 
